@@ -64,16 +64,3 @@ jupyter notebook notebooks/01_eda.ipynb
 # 3. Run Phase 4 ML notebook
 jupyter notebook notebooks/02_modeling.ipynb
 ```
-
----
-
-## GitHub Upload Commands (Phase 5)
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Complete Telco Customer Churn BI & ML project"
-git branch -M main
-git remote add origin https://github.com/<your-username>/telco-customer-churn-bi.git
-git push -u origin main
-```
