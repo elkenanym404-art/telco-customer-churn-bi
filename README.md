@@ -64,3 +64,10 @@ jupyter notebook notebooks/01_eda.ipynb
 # 3. Run Phase 4 ML notebook
 jupyter notebook notebooks/02_modeling.ipynb
 ```
+
+
+---
+
+## Dashboard Preview
+
+![Telco Customer Churn Dashboard](images/dashboard.png)
