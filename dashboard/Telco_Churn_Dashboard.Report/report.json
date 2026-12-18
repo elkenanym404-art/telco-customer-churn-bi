@@ -1,0 +1,169 @@
+{
+  "config": "{\"version\":\"5.51\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU06\",\"version\":\"5.51\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU06",
+            "path": "BaseThemes/CY24SU06.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Telco Customer Churn Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSection",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"kpi_total_customers\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":10,\"z\":0,\"width\":200,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"telco_churn_clean.Total Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Total Customers\"},\"Name\":\"telco_churn_clean.Total Customers\"}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 200,
+          "x": 10,
+          "y": 10,
+          "z": 0
+        },
+        {
+          "config": "{\"name\":\"kpi_churned_customers\",\"layouts\":[{\"id\":0,\"position\":{\"x\":220,\"y\":10,\"z\":1,\"width\":200,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"telco_churn_clean.Churned Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Churned Customers\"},\"Name\":\"telco_churn_clean.Churned Customers\"}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 200,
+          "x": 220,
+          "y": 10,
+          "z": 1
+        },
+        {
+          "config": "{\"name\":\"kpi_churn_rate\",\"layouts\":[{\"id\":0,\"position\":{\"x\":430,\"y\":10,\"z\":2,\"width\":200,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"telco_churn_clean.Churn Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Churn Rate\"},\"Name\":\"telco_churn_clean.Churn Rate\"}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 200,
+          "x": 430,
+          "y": 10,
+          "z": 2
+        },
+        {
+          "config": "{\"name\":\"kpi_avg_monthly_charges\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":10,\"z\":3,\"width\":200,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"telco_churn_clean.Avg Monthly Charges\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Avg Monthly Charges\"},\"Name\":\"telco_churn_clean.Avg Monthly Charges\"}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 200,
+          "x": 640,
+          "y": 10,
+          "z": 3
+        },
+        {
+          "config": "{\"name\":\"kpi_monthly_rev_lost\",\"layouts\":[{\"id\":0,\"position\":{\"x\":850,\"y\":10,\"z\":4,\"width\":200,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"telco_churn_clean.Monthly Revenue Lost\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Monthly Revenue Lost\"},\"Name\":\"telco_churn_clean.Monthly Revenue Lost\"}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 200,
+          "x": 850,
+          "y": 10,
+          "z": 4
+        },
+        {
+          "config": "{\"name\":\"kpi_avg_tenure\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1060,\"y\":10,\"z\":5,\"width\":210,\"height\":90}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"telco_churn_clean.Avg Tenure\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Avg Tenure\"},\"Name\":\"telco_churn_clean.Avg Tenure\"}]}}}",
+          "filters": "[]",
+          "height": 90,
+          "width": 210,
+          "x": 1060,
+          "y": 10,
+          "z": 5
+        },
+        {
+          "config": "{\"name\":\"slicer_contract\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":115,\"z\":6,\"width\":200,\"height\":120}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"telco_churn_clean.Contract\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Contract\"},\"Name\":\"telco_churn_clean.Contract\"}]}}}",
+          "filters": "[]",
+          "height": 120,
+          "width": 200,
+          "x": 10,
+          "y": 115,
+          "z": 6
+        },
+        {
+          "config": "{\"name\":\"slicer_internet\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":245,\"z\":7,\"width\":200,\"height\":120}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"telco_churn_clean.InternetService\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"InternetService\"},\"Name\":\"telco_churn_clean.InternetService\"}]}}}",
+          "filters": "[]",
+          "height": 120,
+          "width": 200,
+          "x": 10,
+          "y": 245,
+          "z": 7
+        },
+        {
+          "config": "{\"name\":\"slicer_senior\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":375,\"z\":8,\"width\":200,\"height\":100}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"telco_churn_clean.SeniorCitizen\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"SeniorCitizen\"},\"Name\":\"telco_churn_clean.SeniorCitizen\"}]}}}",
+          "filters": "[]",
+          "height": 100,
+          "width": 200,
+          "x": 10,
+          "y": 375,
+          "z": 8
+        },
+        {
+          "config": "{\"name\":\"textbox_commentary\",\"layouts\":[{\"id\":0,\"position\":{\"x\":10,\"y\":485,\"z\":9,\"width\":200,\"height\":225}}],\"singleVisual\":{\"visualType\":\"textbox\",\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Key Insights: Month-to-month contracts, fiber optic users, and customers in their first 12 months drive the highest churn. Electronic check payments also correlate with elevated churn rates.\",\"textStyle\":{\"fontSize\":\"10pt\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 225,
+          "width": 200,
+          "x": 10,
+          "y": 485,
+          "z": 9
+        },
+        {
+          "config": "{\"name\":\"visual_churn_by_contract\",\"layouts\":[{\"id\":0,\"position\":{\"x\":220,\"y\":115,\"z\":10,\"width\":340,\"height\":290}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"telco_churn_clean.Contract\",\"active\":true}],\"Y\":[{\"queryRef\":\"telco_churn_clean.Churn Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Contract\"},\"Name\":\"telco_churn_clean.Contract\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Churn Rate\"},\"Name\":\"telco_churn_clean.Churn Rate\"}]}}}",
+          "filters": "[]",
+          "height": 290,
+          "width": 340,
+          "x": 220,
+          "y": 115,
+          "z": 10
+        },
+        {
+          "config": "{\"name\":\"visual_churn_by_tenure\",\"layouts\":[{\"id\":0,\"position\":{\"x\":570,\"y\":115,\"z\":11,\"width\":350,\"height\":290}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"telco_churn_clean.TenureGroup\",\"active\":true}],\"Y\":[{\"queryRef\":\"telco_churn_clean.Churn Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"TenureGroup\"},\"Name\":\"telco_churn_clean.TenureGroup\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Churn Rate\"},\"Name\":\"telco_churn_clean.Churn Rate\"}]}}}",
+          "filters": "[]",
+          "height": 290,
+          "width": 350,
+          "x": 570,
+          "y": 115,
+          "z": 11
+        },
+        {
+          "config": "{\"name\":\"visual_churn_by_internet\",\"layouts\":[{\"id\":0,\"position\":{\"x\":930,\"y\":115,\"z\":12,\"width\":340,\"height\":290}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Category\":[{\"queryRef\":\"telco_churn_clean.InternetService\",\"active\":true}],\"Y\":[{\"queryRef\":\"telco_churn_clean.Churned Customers\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"InternetService\"},\"Name\":\"telco_churn_clean.InternetService\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Churned Customers\"},\"Name\":\"telco_churn_clean.Churned Customers\"}]}}}",
+          "filters": "[]",
+          "height": 290,
+          "width": 340,
+          "x": 930,
+          "y": 115,
+          "z": 12
+        },
+        {
+          "config": "{\"name\":\"visual_churn_by_payment\",\"layouts\":[{\"id\":0,\"position\":{\"x\":220,\"y\":415,\"z\":13,\"width\":520,\"height\":295}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"telco_churn_clean.PaymentMethod\",\"active\":true}],\"Y\":[{\"queryRef\":\"telco_churn_clean.Churn Rate\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"PaymentMethod\"},\"Name\":\"telco_churn_clean.PaymentMethod\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Churn Rate\"},\"Name\":\"telco_churn_clean.Churn Rate\"}]}}}",
+          "filters": "[]",
+          "height": 295,
+          "width": 520,
+          "x": 220,
+          "y": 415,
+          "z": 13
+        },
+        {
+          "config": "{\"name\":\"visual_charges_by_churn\",\"layouts\":[{\"id\":0,\"position\":{\"x\":750,\"y\":415,\"z\":14,\"width\":520,\"height\":295}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"telco_churn_clean.Churn\",\"active\":true}],\"Y\":[{\"queryRef\":\"telco_churn_clean.Avg Monthly Charges\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"telco_churn_clean\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Churn\"},\"Name\":\"telco_churn_clean.Churn\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Avg Monthly Charges\"},\"Name\":\"telco_churn_clean.Avg Monthly Charges\"}]}}}",
+          "filters": "[]",
+          "height": 295,
+          "width": 520,
+          "x": 750,
+          "y": 415,
+          "z": 14
+        }
+      ],
+      "width": 1280
+    }
+  ]
+}
